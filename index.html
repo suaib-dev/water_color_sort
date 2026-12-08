@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Water Sort Puzzle — a relaxing, tactile color-sorting brain game with 120 verified-solvable levels, unlockable themes, and offline-first privacy.">
+  <title>Water Sort Puzzle | Pour, Sort &amp; Relax</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 3h6" />
+            <path d="M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3" />
+            <path d="M7.5 15h9" />
+          </svg>
+        </span>
+        <span>Water Sort Puzzle</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="main-content">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Brain Challenge • Offline Friendly</p>
+          <h1 id="main-content" tabindex="-1">
+            W<span class="title-accent-a">a</span>ter Sor<span class="title-accent-t">t</span> Pu<span class="title-accent-z">zz</span>le
+          </h1>
+          <p class="hero-lead">
+            Pour vibrant liquids between glass vials until every tube holds a single pure color.
+            Enjoy crisp tactile animations, procedural audio, and 120 verified-solvable puzzles with zero account sign-up.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#how-to-play">How to Play</a>
+            <a class="btn btn-secondary" href="#features">Explore Features</a>
+          </div>
+
+          <ul class="hero-stats">
+            <li>
+              <span class="stat-value">120</span>
+              <span class="stat-label">Verified Levels</span>
+            </li>
+            <li>
+              <span class="stat-value">12</span>
+              <span class="stat-label">Liquid Colors (A–L)</span>
+            </li>
+            <li>
+              <span class="stat-value">100%</span>
+              <span class="stat-label">On-Device Saves</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="demo-card" aria-labelledby="demo-title">
+          <div class="demo-header">
+            <h2 class="demo-title" id="demo-title">Try a Quick Pour</h2>
+            <div class="demo-controls">
+              <button type="button" id="demo-symbols" class="chip-btn" aria-pressed="false">
+                Symbols (A–L)
+              </button>
+              <button type="button" id="demo-reset" class="chip-btn">
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div id="tubes-stage" class="tubes-stage" role="group" aria-label="Interactive sorting tubes">
+            <button type="button" class="tube-btn" data-tube="0" aria-pressed="false"></button>
+            <button type="button" class="tube-btn" data-tube="1" aria-pressed="false"></button>
+            <button type="button" class="tube-btn" data-tube="2" aria-pressed="false"></button>
+          </div>
+
+          <p id="demo-status" class="demo-status" aria-live="polite">
+            Tap any filled tube, then tap a destination tube to pour.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="features-heading">Designed for Calm, Tactile Focus</h2>
+          <p class="muted">
+            Every detail is built to feel crisp on mobile—from fluid pouring physics to accessible color symbols.
+          </p>
+        </header>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+              </svg>
+            </div>
+            <h3>Tap or Swipe to Pour</h3>
+            <p>
+              Tap a tube to lift it and tap a target, or swipe smoothly from source to destination for effortless one-handed play.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z" />
+              </svg>
+            </div>
+            <h3>Smart Hints &amp; Boosters</h3>
+            <p>
+              Earn jewels on every solved board and spend them on smart solver Hints, Undo steps, or up to two extra empty tubes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3 7h7l-5.5 4.5 2 7L12 16l-6.5 4.5 2-7L2 9h7z" />
+              </svg>
+            </div>
+            <h3>Themes &amp; Tube Styles</h3>
+            <p>
+              Unlock five board themes (from Midnight Lab to Royal Violet) and five glass shapes including Potion Flask and Crystal Vial.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Colorblind Symbols (A–L)</h3>
+            <p>
+              Enable optional letter badges across all 12 liquid colors so every puzzle remains clear and playable for everyone.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-to-play" class="section" aria-labelledby="howto-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="howto-heading">How to Play</h2>
+          <p class="muted">Three simple rules—easy to learn in seconds, rewarding to master across 120 levels.</p>
+        </header>
+
+        <ol class="steps-list">
+          <li>
+            <h3>Select a Source Tube</h3>
+            <p class="muted">Tap or swipe from any tube containing liquid to pick up its top color layers.</p>
+          </li>
+          <li>
+            <h3>Match Top Colors</h3>
+            <p class="muted">Pour only onto the same top color—or into an empty tube—when there is enough room.</p>
+          </li>
+          <li>
+            <h3>Complete Every Vial</h3>
+            <p class="muted">Sort all matching colors into separate tubes to clear the level and earn jewels.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="muted">&copy; 2026 BitCodeHub. Water Sort Puzzle.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
